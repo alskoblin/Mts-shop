@@ -19,7 +19,7 @@ jobs:
     env:
       CHECK_MODE: ${{ inputs.mode || 'full' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.3
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
