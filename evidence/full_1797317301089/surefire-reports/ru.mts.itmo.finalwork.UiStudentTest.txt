@@ -1,0 +1,186 @@
+-------------------------------------------------------------------------------
+Test set: ru.mts.itmo.finalwork.UiStudentTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 2.853 s <<< FAILURE! -- in ru.mts.itmo.finalwork.UiStudentTest
+ru.mts.itmo.finalwork.UiStudentTest.UI02_showServerValidationError -- Time elapsed: 2.352 s <<< ERROR!
+com.microsoft.playwright.impl.TargetClosedError: 
+Error {
+  message='Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+<launched> pid=20953
+[pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+<launched> pid=20953
+[pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+    at DispatcherConnection.dispatch (/private[tmp]/playwright-java-2552840414992502130/package/lib/server/dispatchers/dispatcher.js:340:15)
+}
+Call log:
+-   - <launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+-   - <launched> pid=20953
+-   - [pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+-   - [pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+-   - [pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+-   - [pid=20953] <gracefully close start>
+-   - [pid=20953] <kill>
+-   - [pid=20953] <will force kill>
+-   - [pid=20953] exception while trying to kill process: Error: kill EPERM
+-   - [pid=20953] <process did exit: exitCode=null, signal=SIGTRAP>
+-   - [pid=20953] starting temporary directories cleanup
+-   - [pid=20953] finished temporary directories cleanup
+-   - [pid=20953] <gracefully close end>
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.BrowserTypeImpl.launch(BrowserTypeImpl.java:48)
+	at com.microsoft.playwright.impl.BrowserTypeImpl.launch(BrowserTypeImpl.java:35)
+	at ru.mts.itmo.finalwork.TestSupport.page(TestSupport.java:25)
+	at ru.mts.itmo.finalwork.UiStudentTest.UI02_showServerValidationError(UiStudentTest.java:31)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+<launched> pid=20953
+[pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+<launched> pid=20953
+[pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+    at DispatcherConnection.dispatch (/private[tmp]/playwright-java-2552840414992502130/package/lib/server/dispatchers/dispatcher.js:340:15)
+}
+Call log:
+-   - <launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-6CADqC --remote-debugging-pipe --no-startup-window
+-   - <launched> pid=20953
+-   - [pid=20953][err] [1215/094825.382540:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+-   - [pid=20953][err] [1215/094825.384381:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+-   - [pid=20953][err] [1215/094825.385157:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20953: Permission denied (1100)
+-   - [pid=20953] <gracefully close start>
+-   - [pid=20953] <kill>
+-   - [pid=20953] <will force kill>
+-   - [pid=20953] exception while trying to kill process: Error: kill EPERM
+-   - [pid=20953] <process did exit: exitCode=null, signal=SIGTRAP>
+-   - [pid=20953] starting temporary directories cleanup
+-   - [pid=20953] finished temporary directories cleanup
+-   - [pid=20953] <gracefully close end>
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:259)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 9 more
+
+ru.mts.itmo.finalwork.UiStudentTest.UI01_createAndCancelInBrowser -- Time elapsed: 0.434 s <<< ERROR!
+com.microsoft.playwright.impl.TargetClosedError: 
+Error {
+  message='Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+<launched> pid=20961
+[pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+[pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+[pid=20961] starting temporary directories cleanup
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+<launched> pid=20961
+[pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+[pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+[pid=20961] starting temporary directories cleanup
+    at DispatcherConnection.dispatch (/private[tmp]/playwright-java-2552840414992502130/package/lib/server/dispatchers/dispatcher.js:340:15)
+}
+Call log:
+-   - <launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+-   - <launched> pid=20961
+-   - [pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+-   - [pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+-   - [pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+-   - [pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+-   - [pid=20961] starting temporary directories cleanup
+-   - [pid=20961] <gracefully close start>
+-   - [pid=20961] <kill>
+-   - [pid=20961] <skipped force kill spawnedProcess.killed=false processClosed=true>
+-   - [pid=20961] finished temporary directories cleanup
+-   - [pid=20961] <gracefully close end>
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.BrowserTypeImpl.launch(BrowserTypeImpl.java:48)
+	at com.microsoft.playwright.impl.BrowserTypeImpl.launch(BrowserTypeImpl.java:35)
+	at ru.mts.itmo.finalwork.TestSupport.page(TestSupport.java:25)
+	at ru.mts.itmo.finalwork.UiStudentTest.UI01_createAndCancelInBrowser(UiStudentTest.java:12)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+<launched> pid=20961
+[pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+[pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+[pid=20961] starting temporary directories cleanup
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+Browser logs:
+
+<launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+<launched> pid=20961
+[pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+[pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+[pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+[pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+[pid=20961] starting temporary directories cleanup
+    at DispatcherConnection.dispatch (/private[tmp]/playwright-java-2552840414992502130/package/lib/server/dispatchers/dispatcher.js:340:15)
+}
+Call log:
+-   - <launching> [workspace]/work/browsers/chromium_headless_shell-1194/chrome-mac/headless_shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=[tmp]/playwright_chromiumdev_profile-dTNz9X --remote-debugging-pipe --no-startup-window
+-   - <launched> pid=20961
+-   - [pid=20961][err] [1215/094825.866404:ERROR:base/power_monitor/thermal_state_observer_mac.mm:140] ThermalStateObserverMac unable to register to power notifications. Result: 9
+-   - [pid=20961][err] [1215/094825.867892:ERROR:net/dns/dns_config_service_posix.cc:142] DNS config watch failed to start.
+-   - [pid=20961][err] [1215/094825.868344:FATAL:base/apple/mach_port_rendezvous_mac.cc:156] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.20961: Permission denied (1100)
+-   - [pid=20961] <process did exit: exitCode=null, signal=SIGTRAP>
+-   - [pid=20961] starting temporary directories cleanup
+-   - [pid=20961] <gracefully close start>
+-   - [pid=20961] <kill>
+-   - [pid=20961] <skipped force kill spawnedProcess.killed=false processClosed=true>
+-   - [pid=20961] finished temporary directories cleanup
+-   - [pid=20961] <gracefully close end>
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:259)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 9 more
+

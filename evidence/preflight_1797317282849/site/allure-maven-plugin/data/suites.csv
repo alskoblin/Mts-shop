@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Tue Dec 15 09:48:05 MSK 2026","Tue Dec 15 09:48:05 MSK 2026","308","","ru.mts.itmo.finalwork.EnvironmentTest","","ru.mts.itmo.finalwork.EnvironmentTest","httpAndRealDatabase","httpAndRealDatabase()",""
+"broken","Tue Dec 15 09:48:05 MSK 2026","Tue Dec 15 09:48:07 MSK 2026","2166","","ru.mts.itmo.finalwork.EnvironmentTest","","ru.mts.itmo.finalwork.EnvironmentTest","browserCanOpenApplication","browserCanOpenApplication()",""
+"passed","Tue Dec 15 09:48:05 MSK 2026","Tue Dec 15 09:48:05 MSK 2026","2","","ru.mts.itmo.finalwork.EnvironmentTest","","ru.mts.itmo.finalwork.EnvironmentTest","pipelineSignal","pipelineSignal()",""

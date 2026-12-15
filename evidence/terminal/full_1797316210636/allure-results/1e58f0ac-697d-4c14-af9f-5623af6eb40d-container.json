@@ -1,0 +1,1 @@
+{"uuid":"1e58f0ac-697d-4c14-af9f-5623af6eb40d","name":"API01: POST /api/orders от alice: статус 201, поля владельца/суммы/состояния и чтение созданного ID.","children":["d64b945e-cf9d-4b37-ba45-4eb593d9e3bb"],"befores":[],"afters":[],"start":1797316215819,"stop":1797316215826}

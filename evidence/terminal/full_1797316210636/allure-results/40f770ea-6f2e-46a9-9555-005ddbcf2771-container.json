@@ -1,0 +1,1 @@
+{"uuid":"40f770ea-6f2e-46a9-9555-005ddbcf2771","name":"UT03: Создайте Mockito mock OrderRepository. При количестве 0 ждите IllegalArgumentException и отсутствие обращений к репозиторию.","children":["2bed2faa-92fc-4729-ad08-24d6564f5880"],"befores":[],"afters":[],"start":1797316216171,"stop":1797316216637}
